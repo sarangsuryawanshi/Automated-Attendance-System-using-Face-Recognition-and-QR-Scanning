@@ -1,0 +1,12 @@
+Install all the required modules using the following commands:
+
+pip install tk
+pip install opencv-contrib-python
+pip install numpy
+pip install pillow
+pip install pandas
+pip install pyzbar
+pip install qrcode
+pip install datetime
+pip install time
+pip install csv
